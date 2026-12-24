@@ -197,6 +197,25 @@ button { font-family: inherit; }
 }
 .lang-switch:hover { border-color: #F2B6C4; color: var(--primary-dark); background: #FFF5F7; text-decoration: none; transform: translateY(-1px); }
 
+/* 📊 리포트 바로가기 (상단 pill + 푸터) — 미르샵 운영자용 리포트 잠금 화면으로 이동 */
+.report-pill {
+  display: inline-flex; align-items: center; justify-content: center; gap: 5px;
+  min-height: 38px; padding: 4px 13px 4px 11px;
+  border: 1px solid #CDBDF5; border-radius: 999px;
+  background: var(--lilac-soft); color: #5B3FB5;
+  font-size: 13px; font-weight: 800; text-decoration: none; white-space: nowrap;
+  box-shadow: 0 6px 14px -10px rgba(91, 63, 181, .55);
+  transition: border-color .18s, color .18s, background .18s, box-shadow .18s, transform .18s;
+}
+.report-pill:hover { border-color: #B79DF0; color: #47309A; background: #E9E0FF; text-decoration: none; transform: translateY(-1px); }
+.report-pill__icon { font-size: 14px; line-height: 1; }
+.site-footer__col a.footer-report-pill {
+  display: inline-flex; align-items: center; gap: 4px;
+  padding: 1px 10px; border: 1px solid #CDBDF5; border-radius: 999px;
+  background: var(--lilac-soft); color: #5B3FB5; font-weight: 800; font-size: 13px;
+}
+.site-footer__col a.footer-report-pill:hover { border-color: #B79DF0; background: #E9E0FF; color: #47309A; text-decoration: none; }
+
 /* clean category menu bar under the header */
 .cat-bar { border-top: 1px solid rgba(241, 231, 219, .7); background: rgba(255, 251, 246, .66); }
 .cat-bar__inner {
@@ -1189,6 +1208,8 @@ a.cmp-row:hover { text-decoration: none; border-color: #F2C2CE; background: #fff
   .wish-pill { min-height: 34px; padding: 4px 9px 4px 9px; }
   .wish-pill__label { display: none; }
   .lang-switch { height: 34px; min-width: 44px; padding: 0 10px; }
+  .report-pill { min-height: 34px; padding: 4px 10px 4px 9px; font-size: 12.5px; gap: 4px; }
+  .report-pill__icon { font-size: 13px; }
   .hero-slider { padding: 14px 0 52px; }
   .hero-slider__stage { border-radius: 26px; }
   .hero-slide { grid-template-columns: 1fr; gap: 18px; padding: 24px 18px 62px; }
