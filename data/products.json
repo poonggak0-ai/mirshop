@@ -1,6 +1,6 @@
 {
 "site_base": "https://poonggak0-ai.github.io/mirshop",
-"generated_at": "2026-12-24T05:36:02Z",
+"generated_at": "2026-12-24T07:28:54Z",
 "categories": [
 {
 "slug": "season-picks",
@@ -1268,7 +1268,7 @@
 "thumbnail_url": "/mirshop/static/images/ksl-academy-cover.jpg",
 "platform": "무료 웹앱",
 "checkout_mode": "external",
-"buy_url": "https://ksl-sign-academy.onrender.com",
+"buy_url": "https://poonggak0-ai.github.io/ksl-sign-academy-pages/",
 "is_affiliate": false,
 "featured": false,
 "badge_ko": "무료",
