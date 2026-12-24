@@ -1177,6 +1177,49 @@ a.cmp-row:hover { text-decoration: none; border-color: #F2C2CE; background: #fff
 .guide-cta__actions { flex: 0 0 auto; }
 
 /* --------------------------------------------------------------------------
+   🛠️ 무료 도구 모음 — cat-bar 강조 + 홈 중단 슬림 배너
+   -------------------------------------------------------------------------- */
+.cat-bar__item--tools { color: #0B5D3B; }
+.cat-bar__item--tools:hover { background: #E7F1EA; color: #084A2F; }
+.cat-bar__item--tools.is-active { background: #E7F1EA; color: #084A2F; }
+
+.tools-banner { position: relative; z-index: 3; margin-top: 4px; padding-bottom: 26px; }
+.tools-banner__card {
+  display: flex; align-items: center; justify-content: space-between; gap: 14px 24px; flex-wrap: wrap;
+  padding: 18px 22px; border-radius: 24px;
+  background: linear-gradient(120deg, #F1FAF4 0%, #FFFDF7 55%, #FFF6EF 100%);
+  border: 1px solid #CFE6D7; box-shadow: var(--shadow-sm);
+}
+.tools-banner__copy { min-width: 0; flex: 1 1 320px; }
+.tools-banner__eyebrow {
+  margin: 0; display: inline-flex; align-items: center; gap: 6px;
+  font-size: 12.5px; font-weight: 800; letter-spacing: .01em; color: #0B5D3B;
+}
+.tools-banner__title {
+  margin: 4px 0 0; font-size: clamp(18px, 2.2vw, 22px); font-weight: 800;
+  letter-spacing: -0.02em; line-height: 1.32; color: var(--ink);
+}
+.tools-banner__desc { margin: 4px 0 0; font-size: 13.5px; font-weight: 600; color: var(--muted); }
+.tools-banner__links { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; }
+.tools-banner__link, .tools-banner__more {
+  display: inline-flex; align-items: center; gap: 5px; min-height: 38px; padding: 7px 14px;
+  border-radius: 999px; border: 1px solid var(--line-strong); background: #fff;
+  font-size: 13px; font-weight: 800; color: var(--ink-soft); text-decoration: none; white-space: nowrap;
+  transition: border-color .18s, background .18s, color .18s, transform .18s;
+}
+.tools-banner__link:hover { border-color: #B7D9C5; background: #F1FAF4; color: #0B5D3B; text-decoration: none; transform: translateY(-1px); }
+.tools-banner__link--tax { border-color: #0B5D3B; background: #0B5D3B; color: #fff; }
+.tools-banner__link--tax:hover { background: #0E7350; border-color: #0E7350; color: #fff; }
+.tools-banner__more { border-style: dashed; color: #0B5D3B; }
+.tools-banner__more:hover { background: #F1FAF4; text-decoration: none; }
+@media (max-width: 760px) {
+  .tools-banner { padding-bottom: 18px; }
+  .tools-banner__card { padding: 16px 16px; border-radius: 22px; gap: 12px; }
+  .tools-banner__links { width: 100%; }
+  .tools-banner__link, .tools-banner__more { flex: 1 1 auto; justify-content: center; }
+}
+
+/* --------------------------------------------------------------------------
    Responsive
    -------------------------------------------------------------------------- */
 @media (max-width: 1160px) {
