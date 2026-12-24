@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>리포트 잠금 · 미르샵</title>
+  <link rel="icon" href="../favicon.png" type="image/png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="rpt-body rpt-locked">
+  <main id="lockScreen" class="lock-wrap">
+    <form id="lockForm" class="login-card login-card--lock" autocomplete="off" novalidate>
+      <span class="lock-icon" aria-hidden="true">🔒</span>
+      <h1>📊 미르샵 리포트</h1>
+      <label class="sr-only" for="reportsPin">리포트 비밀번호</label>
+      <input id="reportsPin" name="pin" type="password" inputmode="numeric" autocomplete="off" placeholder="리포트 비밀번호" required autofocus>
+      <div id="lockError" class="alert alert--error" role="alert" hidden></div>
+      <button id="reportsUnlock" type="submit" class="btn btn--primary btn--block">리포트 열기</button>
+    </form>
+  </main>
+  <div id="reportApp" class="rpt-app" hidden></div>
+  <script src="app.js" defer></script>
+</body>
+</html>
