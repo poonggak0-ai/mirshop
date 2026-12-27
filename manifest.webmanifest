@@ -4,8 +4,8 @@
   "description": "노션 템플릿 · 비즈니스 키트 · AI 자동화 · 인기 실물과 뷰티까지 한 번에 만나는 미르샵",
   "lang": "ko",
   "display": "standalone",
-  "start_url": "/mirshop/",
-  "scope": "/mirshop/",
+  "start_url": "/",
+  "scope": "/",
   "theme_color": "#E0674F",
   "background_color": "#FFF3E8",
   "icons": [

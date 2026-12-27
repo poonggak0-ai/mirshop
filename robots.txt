@@ -2,7 +2,6 @@ User-agent: *
 Allow: /
 Disallow: /admin
 Disallow: /reports/
-Disallow: /mirshop/reports/
 Disallow: /api/
 
-Sitemap: https://poonggak0-ai.github.io/mirshop/sitemap.xml
+Sitemap: https://mirshop.kr/sitemap.xml
